@@ -46,6 +46,7 @@
 | 6 | Excelによる売上の自動集計 | Excel | [Zenn](https://zenn.dev/shimodata/articles/excel-sales-auto-aggregation) |
 | 7 | 録画動画から装備一覧CSVを作るツール（Gemini API） | Python / Gemini API / ffmpeg / Flask | [Zenn](https://zenn.dev/shimodata/articles/gemini-video-charm-csv) / [GitHub](https://github.com/oranegewimps/charm_extractor) |
 | 8 | スマホ動画から領収書・名刺をCSVにするWebアプリ（Gemini API） | Python / Gemini API / FastAPI / ffmpeg | [Zenn](https://zenn.dev/shimodata/articles/gemini-video-receipt-csv) / [GitHub](https://github.com/oranegewimps/video-receipt-ocr) |
+| 9 | 予実管理ダッシュボード（Power BI） | Power BI / DAX / Power Query | [Zenn](https://zenn.dev/shimodata/articles/powerbi-budget-vs-actual-dashboard) / [GitHub](https://github.com/oranegewimps/powerbi-budget-vs-actual) |
 
 ---
 
