@@ -47,6 +47,7 @@
 | 7 | 録画動画から装備一覧CSVを作るツール（Gemini API） | Python / Gemini API / ffmpeg / Flask | [Zenn](https://zenn.dev/shimodata/articles/gemini-video-charm-csv) / [GitHub](https://github.com/oranegewimps/charm_extractor) |
 | 8 | スマホ動画から領収書・名刺をCSVにするWebアプリ（Gemini API） | Python / Gemini API / FastAPI / ffmpeg | [Zenn](https://zenn.dev/shimodata/articles/gemini-video-receipt-csv) / [GitHub](https://github.com/oranegewimps/video-receipt-ocr) |
 | 9 | 予実管理ダッシュボード（Power BI） | Power BI / DAX / Power Query | [Zenn](https://zenn.dev/shimodata/articles/powerbi-budget-vs-actual-dashboard) / [GitHub](https://github.com/oranegewimps/powerbi-budget-vs-actual) |
+| 10 | 電力需要の予実パイプライン（OCCTO公開データ） | Python / GCP / BigQuery / dbt / Terraform / GitHub Actions / Looker Studio | [Zenn](https://zenn.dev/shimodata/articles/kyushu-power-forecast-pipeline) / [GitHub](https://github.com/oranegewimps/kyushu-power-pipeline) / [Dashboard](https://datastudio.google.com/reporting/4cea5ddc-0221-43f4-b9b4-54d9767ee05c) |
 
 ---
 
